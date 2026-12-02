@@ -179,6 +179,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .sc-in .tx{font:400 14px/1.4 var(--body)}
 .sc-in .tx small{display:block;color:#aebfe0;font:400 12px var(--mono);margin-top:3px}
 .sc-in a.more{display:inline-block;margin-top:10px;color:var(--hi);font:600 13px var(--mono);text-decoration:underline}
+.sc-w .sc-p{width:min(760px,92vw)}.sc-in .cmp{max-width:none;font-size:13.5px;color:#fff}.sc-in .cmp th{color:#aebfe0;border-bottom:1px solid rgba(255,255,255,.35)}.sc-in .cmp td,.sc-in .cmp th{border-bottom:1px solid rgba(255,255,255,.15);padding:8px 10px}.sc-in .cmp td:first-child,.sc-in .cmp td:last-child{color:#fff}.sc-in .cmp tr.tot td{background:rgba(255,255,255,.1);border-top:1px solid rgba(255,255,255,.4)}.sc-in .cmp-n{color:#aebfe0;font-size:12px;margin-top:12px}
 </style>
 </head>
 <body>
@@ -262,19 +263,26 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <h2>Google it. Go ahead.</h2>
   <p class="lead">Search: <b>"How much does it actually cost to employ a receptionist or appointment setter in Idaho? Break out the salary and itemize every extra cost to the employer."</b> Almost every answer says the same thing: an employee costs <b>25% to 45% more</b> than the salary on their offer letter.</p>
   <div class="cmp-w"><table class="cmp">
+    <thead><tr><th>Per month</th><th>Your staff: full-time receptionist + 15 hr/wk setter</th><th>Our 2 AI agents: 24/7 receptionist + 40 hr/wk setter</th></tr></thead>
+    <tbody>
+    <tr><td>Hours covered</td><td>about 240</td><td>about 900</td></tr>
+    <tr class="tot"><td>What it costs you</td><td>about $7,200</td><td>$2.40 an hour, about 900 hours a month</td></tr>
+    <tr class="tot"><td>Cost per hour covered</td><td>about $30</td><td>$2.40</td></tr>
+    </tbody></table></div>
+  <div class="sc sc-w"><button type="button" class="sc-b" aria-haspopup="true">See the full breakdown <i>+</i></button><div class="sc-p"><div class="sc-in"><div class="cmp-w"><table class="cmp">
     <thead><tr><th>Front desk and appointment setting</th><th>Your staff: full-time receptionist + 15 hr/wk setter</th><th>Our 2 AI agents: 24/7 receptionist + 40 hr/wk setter</th></tr></thead>
     <tbody>
     <tr><td>Receptionist hours</td><td>40 a week, weekdays only</td><td>24 hours a day, 7 days a week</td></tr>
     <tr><td>Appointment setter hours</td><td>15 a week</td><td>40 a week: appointment setting and follow-up calls during business hours (adjustable)</td></tr>
-    <tr><td>Total hours covered per year</td><td>about 2,900</td><td>about 10,800</td></tr>
-    <tr><td>Salary</td><td>about $55,600</td><td>None</td></tr>
-    <tr><td>Soft costs: payroll taxes, unemployment tax, health insurance, retirement match, equipment and desk space</td><td>about $21,400</td><td>None</td></tr>
-    <tr><td>Cost to gain an employee: job ads, recruiting, training and early turnover</td><td>about $9,400</td><td>None</td></tr>
+    <tr><td>Total hours covered per month</td><td>about 240</td><td>about 900</td></tr>
+    <tr><td>Salary, per month</td><td>about $4,630</td><td>None</td></tr>
+    <tr><td>Soft costs, per month: payroll taxes, unemployment tax, health insurance, retirement match, equipment and desk space</td><td>about $1,780</td><td>None</td></tr>
+    <tr><td>Cost to gain an employee, per month: job ads, recruiting, training and early turnover</td><td>about $790</td><td>None</td></tr>
     <tr><td>Sick days, vacation, holidays, overtime</td><td>Paid, and someone has to cover</td><td>None</td></tr>
-    <tr class="tot"><td>Bottom line, per year</td><td>about $86,400</td><td>Free call, exact quote</td></tr>
+    <tr class="tot"><td>Bottom line, per month</td><td>about $7,200</td><td>$2.40 an hour, about 900 hours a month</td></tr>
     <tr class="tot"><td>Cost per hour covered</td><td>about $30</td><td>$2.40</td></tr>
     </tbody></table></div>
-  <p class="cmp-n">Staff: a full-time receptionist at about $40,000 (Boise and Idaho salary data, Robert Half and Salary.com) plus a 15-hour-a-week setter at $20 an hour. Taxes, insurance and equipment are estimates built from a Google AI search and U.S. Bureau of Labor Statistics data. Cost to gain an employee is two hires at the national average of about $4,700 per hire (SHRM), and many hires cost more. Overnight pay premiums are not included. In construction, workers' comp pushes the cost of an employee even higher.</p>
+  <p class="cmp-n">Staff: a full-time receptionist at about $40,000 (Boise and Idaho salary data, Robert Half and Salary.com) plus a 15-hour-a-week setter at $20 an hour. Taxes, insurance and equipment are estimates built from a Google AI search and U.S. Bureau of Labor Statistics data. Cost to gain an employee is two hires, spread over 12 months, at the national average of about $4,700 per hire (SHRM), and many hires cost more. Overnight pay premiums are not included. In construction, workers' comp pushes the cost of an employee even higher.</p></div></div></div>
   <p class="lead" style="margin-top:22px;max-width:760px"><b>No health insurance. No unemployment taxes. No sick days, overtime or regular salary.</b> And it answers several calls at once, at 2 a.m. or on Christmas.</p>
   <div class="cmp-g">
     <div><h3 class="cmp-h">What your agent handles</h3><p>Answering every call, answering the questions customers always ask, booking the job, following up with leads, and covering after hours.</p></div>
