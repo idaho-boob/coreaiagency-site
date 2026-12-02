@@ -99,6 +99,7 @@ mark{background:linear-gradient(transparent 58%,var(--hi) 58%);color:inherit;pad
 .agent .ex{font:400 13px var(--mono);background:var(--concrete);border-radius:10px;padding:10px 12px;color:var(--ink);margin-top:auto}
 .agent.wide{grid-column:span 3;flex-direction:row;align-items:center;justify-content:space-between;gap:24px;background:var(--hi)}
 /* process */
+.cmp-w{overflow-x:auto;margin-top:26px}.cmp{width:100%;max-width:860px;border-collapse:collapse;font-size:16px}.cmp th,.cmp td{padding:11px 14px;text-align:left;border-bottom:1px solid #D5DEF0;vertical-align:top}.cmp th{font:700 13px/1.2 var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);border-bottom:2px solid var(--ink)}.cmp td:first-child{font-weight:700;color:var(--ink)}.cmp td:last-child{color:var(--ink);font-weight:600}.cmp tr.tot td{font-weight:800;border-top:2px solid var(--ink);background:#F4F7FD}.cmp-n{font-size:13.5px;color:var(--mute);max-width:760px;margin-top:10px}.cmp-h{font-size:22px;margin:40px 0 8px;color:var(--ink)}.cmp-g{display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:860px}.cmp-g p{font-size:16.5px;color:var(--mute);margin:0}@media(max-width:700px){.cmp-g{grid-template-columns:1fr;gap:0}.cmp{font-size:14.5px}.cmp th,.cmp td{padding:9px 8px}}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:2px solid var(--ink)}
 .step{padding:26px 22px 0 0}
 .step .n{font:500 13px var(--mono);color:var(--line);margin-bottom:10px;display:block}
@@ -256,6 +257,46 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </div></section>
 
+<section id="cost"><div class="wrap rv">
+  <p class="eyebrow">The real cost of a hire</p>
+  <h2>What a hire really costs. And what an AI agent doesn't.</h2>
+  <p class="lead">A $45,000 front-desk job doesn't cost $45,000. Here's the full picture, side by side.</p>
+  <div class="cmp-w"><table class="cmp">
+    <thead><tr><th>Cost</th><th>Full-time hire</th><th>AI agent</th></tr></thead>
+    <tbody>
+    <tr><td>Salary</td><td>$38,000 - $52,000</td><td>None. One flat monthly fee.</td></tr>
+    <tr><td>Payroll &amp; unemployment taxes</td><td>$2,900 - $4,000</td><td>$0</td></tr>
+    <tr><td>Health insurance &amp; benefits</td><td>$8,000 - $15,000</td><td>$0</td></tr>
+    <tr><td>Workers' comp &amp; employment insurance</td><td>$400 - $800</td><td>$0</td></tr>
+    <tr><td>Equipment &amp; software</td><td>about $1,500</td><td>$0</td></tr>
+    <tr><td>Recruiting</td><td>$3,000 - $8,000</td><td>$0</td></tr>
+    <tr><td>Training</td><td>$2,000 - $4,000</td><td>Done for you</td></tr>
+    <tr><td>Sick days, vacation, overtime</td><td>Paid, plus overtime pay past 40 hours</td><td>None</td></tr>
+    <tr><td>Turnover</td><td>30 - 40% a year in service jobs</td><td>None</td></tr>
+    <tr class="tot"><td>Year-one cost</td><td>$55,800 - $85,300</td><td>A flat monthly fee</td></tr>
+    </tbody></table></div>
+  <p class="cmp-n">Hire figures exclude paid sick days, vacation and overtime. If the hire doesn't work out, you start over.</p>
+
+  <h3 class="cmp-h">The hours advantage</h3>
+  <div class="cmp-w"><table class="cmp">
+    <thead><tr><th></th><th>Full-time employee</th><th>AI agent</th></tr></thead>
+    <tbody>
+    <tr><td>Hours per week</td><td>40</td><td>168 (24/7)</td></tr>
+    <tr><td>Hours per year</td><td>2,080</td><td>8,760 (24/7/365)</td></tr>
+    <tr><td>Sick days</td><td>5 - 10</td><td>0</td></tr>
+    <tr><td>Vacation days</td><td>10 - 15</td><td>0</td></tr>
+    <tr><td>Holidays</td><td>about 10</td><td>0</td></tr>
+    <tr><td>Hours actually working</td><td>about 1,800</td><td>8,760</td></tr>
+    </tbody></table></div>
+  <p class="lead" style="margin-top:18px;max-width:760px">That's more than four times the hours, and they're the hours that matter most: nights, weekends and the moment a customer calls while you're on the job.</p>
+
+  <div class="cmp-g">
+    <div><h3 class="cmp-h">What your agent handles</h3><p>Answering every call, answering the questions customers always ask, booking the job, following up with leads, and covering after hours.</p></div>
+    <div><h3 class="cmp-h">What still needs a person</h3><p>Showing up at the job, sensitive conversations, and the final call on pricing and decisions. The agent hands those to you.</p></div>
+  </div>
+  <p style="margin-top:22px;max-width:760px;font-size:17px;color:var(--mute)"><b style="color:var(--ink)">Where it fits best:</b> busy phones, the same questions again and again, and a quick review with us each month. This isn't AI versus your people. It catches the calls nobody can, and you close the work.</p>
+  <p class="cmp-n" style="margin-top:18px">Estimates for illustration, drawn from published small-business cost guides and U.S. Bureau of Labor Statistics data. Your numbers will differ. We don't promise results. We prove them.</p>
+</div></section>
 <section class="alt" id="how"><div class="wrap rv">
   <p class="eyebrow">How it works</p>
   <h2>You talk once. We handle the rest.</h2>
